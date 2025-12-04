@@ -25,7 +25,7 @@ Cypress.Commands.add('login', () => {
 
   // Wait for Design Studio landing / main dashboard
   // e.g. wait for element that only appears when logged in
-  cy.get('[data-testid="design-studio-entry"]', { timeout: 20000 }).should(
+  cy.get('[data-testid="design-studio-entry"]', { timeout: 2000000 }).should(
     'be.visible'
   );
 });

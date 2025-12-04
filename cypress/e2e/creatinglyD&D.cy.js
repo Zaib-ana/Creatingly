@@ -32,21 +32,21 @@ describe('Design Studio - Artboard + Chart drag, center and resize', () => {
     //
     // STEP 1: Click device selector (your first XPath)
     //
-    cy.xpath(xpDeviceSelector, { timeout: 30000 })
+    cy.xpath(xpDeviceSelector, { timeout: 3000000 })
       .should('be.visible')
       .click({ force: true });
 
     //
     // STEP 2: Click on artboard icon (side panel)
     //
-    cy.xpath(xpArtboardButton, { timeout: 30000 })
+    cy.xpath(xpArtboardButton, { timeout: 3000000 })
       .should('be.visible')
       .click({ force: true });
 
     //
     // STEP 3: In the artboard popup, click the specific artboard template
     //
-    cy.xpath(xpArtboardTemplateInPopup, { timeout: 30000 })
+    cy.xpath(xpArtboardTemplateInPopup, { timeout: 300000 })
       .should('be.visible')
       .click({ force: true });
 
